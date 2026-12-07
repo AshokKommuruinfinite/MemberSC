@@ -1,0 +1,1 @@
+{"id": "MyResources-Documents-TX-MarketPlace-Formulary", "name": "Formulario", "displayName": "Formulario", "componentName": "MyResources-DocumentsItem", "fields": {"documentType": "Formulary", "state": "TX", "planYear": "{{selectedPlanYear}}", "language": "es", "downloadUrl": "{{formularyDocumentUrl}}"}, "tags": ["Documents", "Formulary", "TX", "MarketPlace"]}
