@@ -11,7 +11,7 @@
     "lblDate": "Fecha de primeros síntomas:",
     "lblShowMore": "Mostrar más",
     "lblDescription": "Si tiene alguna pregunta sobre sus alergias, comuníquese con su doctor y/o recuerde llevar su lista de alergias a su próxima cita con el doctor. ",
-    "lblDescriptionNonMp": "Llame a su médico si tiene alguna pregunta sobre sus alergias y recuerde llevar su lista de alergias a su próxima cita con el médico.",
+    "lblDescriptionNonMp": "Si tiene alguna pregunta sobre sus alergias, comuníquese con su médico y/o recuerde llevar su lista de alergias a su próxima cita con el médico.",
     "lnkContactUs": {
       "text": "Comuníquese con nosotros",
       "href": "/contact"
@@ -21,7 +21,7 @@
     "lblZeroAllergyMessage": "No tiene registros de alergias",
     "lblZeroAllergyMessageNonMP": "No tiene registros de alergias.",
     "lblPrint": "Imprimir",
-    "lblprintHeading": "Registros de alergias",
+    "lblprintHeading": "Registro de alergias",
     "lblPrintGenerated": "Informe generado el:",
     "lblResults": "resultados",
     "lblPostPerPage": 10,
