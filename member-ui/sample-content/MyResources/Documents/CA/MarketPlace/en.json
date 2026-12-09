@@ -25,11 +25,6 @@
         "id": "MyResources-Documents-Gl-Cm-BrokerCompensation",
         "label": "Broker Compensation",
         "documentType": "document"
-      },
-      {
-        "id": "MyResources-Documents-Gl-Cm-Formulary",
-        "label": "Formulary",
-        "documentType": "formulary"
       }
     ]
   }
