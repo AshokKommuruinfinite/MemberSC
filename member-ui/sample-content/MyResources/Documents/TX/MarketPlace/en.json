@@ -12,11 +12,6 @@
         "documentType": "agreement"
       },
       {
-        "id": "MyResources-Documents-Gl-Cm-MemberHandbook",
-        "label": "Member Handbook",
-        "documentType": "member-handbook"
-      },
-      {
         "id": "MyResources-Documents-Gl-Cm-SummaryOfBenefits",
         "label": "Summary of Benefits",
         "documentType": "summary-of-benefits"
